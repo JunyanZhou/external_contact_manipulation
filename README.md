@@ -1,4 +1,4 @@
-# G1 supported manipulation
+# G1 Whole-Body Manipulation with External Support
 
 ![G1 performing table-supported foot pushing, wall-supported box pushing, cabinet-supported drawer pulling, and spring-pedal pressing](docs/media/ext_4tasks.gif)
 
