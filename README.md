@@ -1,5 +1,9 @@
 # G1 supported manipulation
 
+![G1 performing table-supported foot pushing, wall-supported box pushing, cabinet-supported drawer pulling, and spring-pedal pressing](docs/media/ext_4tasks.gif)
+
+*Top left: table push; top right: wall-supported box push; bottom left: drawer pull; bottom right: spring pedal. The table-push panel is shown at 2x speed.*
+
 Training and evaluation code for four G1 tasks, with shared control code and ground-only baselines.
 
 | Task | Configuration in `cfg/task/G1/` |
@@ -13,7 +17,7 @@ The student takes five Cartesian targets and proprioception. Teachers use privil
 
 ## Setup and data
 
-This source export does not contain datasets, checkpoints or videos. Local `outputs/` and `artifacts/` records are excluded from Git. Reported results refer to earlier experiments, not a fresh run of this checkout.
+The GIF above provides a preview of the four tasks. Full-resolution videos, datasets and checkpoints are not included in this source export. Local `outputs/` and `artifacts/` records are excluded from Git. Reported results refer to earlier experiments, not a fresh run of this checkout.
 
 Training requires a compatible Isaac Lab / Isaac Sim environment. `setup.py` does not install the simulator. Restore or regenerate the task scene assets and motion datasets before running; evaluation and warm starts also require the corresponding checkpoints. The complete pipeline has not been rerun from this export.
 
